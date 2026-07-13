@@ -1,0 +1,11 @@
+# 核心
+rank_bm25>=0.2.2          # BM25 关键词检索
+
+# 生成(可选,配置 DEEPSEEK_API_KEY 后启用真实回答)
+openai>=1.30.0           # DeepSeek OpenAI 兼容客户端
+python-dotenv>=1.0.0     # 读取 .env
+
+# —— 以下为生产环境推荐,离线 demo 不强制安装 ——
+# chromadb>=0.5.0        # 向量库
+# sentence-transformers  # BGE-M3 embedding / bge-reranker-v2-m3
+# fastapi + uvicorn      # 若需暴露 HTTP 服务

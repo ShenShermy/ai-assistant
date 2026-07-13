@@ -1,0 +1,55 @@
+{
+  "description": "RAG 检索质量评测集。每题标注 golden 关键词(答案必须命中的章节/事实),用于计算检索命中率。带 needle=true 的为专有名词/编码类问题,最能体现混合检索相对纯向量的优势。",
+  "questions": [
+    {
+      "q": "无线蓝牙耳机出口美国的 HTS 编码和关税税率是多少?",
+      "must_contain": ["8518.30.20", "4.9"],
+      "needle": true
+    },
+    {
+      "q": "棉质 T 恤的 HTS Code 是什么?",
+      "must_contain": ["6109.10.00", "16.5"],
+      "needle": true
+    },
+    {
+      "q": "SKU 编号 TSHIRT-BLK-L-A203 是什么含义?",
+      "must_contain": ["黑色", "大码", "批次"],
+      "needle": true
+    },
+    {
+      "q": "旺季标准尺寸商品的月度仓储费是多少?",
+      "must_contain": ["2.40", "旺季"],
+      "needle": true
+    },
+    {
+      "q": "买家因为不喜欢想退货,运费谁承担?",
+      "must_contain": ["买家", "运费"],
+      "needle": false
+    },
+    {
+      "q": "退款一般多久到账?",
+      "must_contain": ["3", "5", "工作日"],
+      "needle": false
+    },
+    {
+      "q": "库存超过一年会有什么额外费用?",
+      "must_contain": ["6.90", "365"],
+      "needle": true
+    },
+    {
+      "q": "买家消息多久内要首次回复?",
+      "must_contain": ["24", "小时"],
+      "needle": false
+    },
+    {
+      "q": "什么样的 SKU 会进入清仓流程?",
+      "must_contain": ["90", "零销量"],
+      "needle": false
+    },
+    {
+      "q": "A-to-z 索赔的凭证提交时限是多久?",
+      "must_contain": ["48", "小时"],
+      "needle": true
+    }
+  ]
+}
